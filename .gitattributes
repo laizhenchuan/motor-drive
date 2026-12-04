@@ -1,0 +1,7 @@
+# 立创EDA 专业版工程文件为 ZIP 二进制容器，禁止任何行尾换行转换
+*.epro2 binary
+*.eprj binary
+
+# 图片
+*.png binary
+*.jpg binary
